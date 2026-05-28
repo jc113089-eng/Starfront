@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarFront</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-black text-white">
+
+    <div class="container mx-auto p-6">
+
+        <div class="bg-gray-900 rounded-2xl p-4 shadow-lg">
+
+            <h1 class="text-6xl font-extrabold text-center text-yellow-400 mt-8 tracking-widest">
+                StarFront
+            </h1>
+
+        </div>
+
+        <div id="characterList" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+        </div>
+
+        <div class="flex justify-center gap-4 mt-8">
+
+            <button id="prev-btn"
+                class="bg-white text-black px-5 py-2 rounded-xl shadow font-bold cursor-pointer hover:bg-gray-100">
+                Anterior
+            </button>
+
+            <button id="next-btn"
+                class="bg-white text-black px-5 py-2 rounded-xl shadow font-bold cursor-pointer hover:bg-gray-100">
+                Siguiente
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
